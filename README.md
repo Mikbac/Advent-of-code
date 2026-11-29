@@ -4,7 +4,7 @@
 
 [Advent of Code 2025 Home Page](https://adventofcode.com/2025)
 
-:star: **Stars:** 8/24 :star:
+:star: **Stars:** 10/24 :star:
 
 ## [2024](2024)
 

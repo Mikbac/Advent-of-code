@@ -1,6 +1,6 @@
 package main
 
-// Created by MikBac on 2025
+// Created by MikBac on 2026
 
 import (
 	"fmt"
