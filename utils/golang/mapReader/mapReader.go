@@ -13,7 +13,8 @@ func ReadFromFile(filename string, separator string) map[string]string {
 		fmt.Println(err)
 		os.Exit(1)
 	}
-	lines := strings.Split(string(content), "\r\n")
+	normalized := strings.ReplaceAll(string(content), "\r\n", "\n")
+	lines := strings.Split(normalized, "\n")
 
 	values := map[string]string{}
 	for _, line := range lines {

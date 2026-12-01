@@ -13,7 +13,8 @@ func ReadStringsFromFile(filename string) []string {
 		fmt.Println(err)
 		os.Exit(1)
 	}
-	lines := strings.Split(string(content), "\r\n")
+	normalized := strings.ReplaceAll(string(content), "\r\n", "\n")
+	lines := strings.Split(normalized, "\n")
 
 	// remove last line if blank
 	if lines[len(lines)-1] == "" {
@@ -29,7 +30,8 @@ func ReadIntsFromFile(filename string) []int {
 		fmt.Println(err)
 		os.Exit(1)
 	}
-	lines := strings.Split(string(content), "\r\n")
+	normalized := strings.ReplaceAll(string(content), "\r\n", "\n")
+	lines := strings.Split(normalized, "\n")
 	var numbers []int
 
 	// convert only numbers

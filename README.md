@@ -1,5 +1,11 @@
 # Advent of code solutions
 
+## [2026](2026)
+
+[Advent of Code 2026 Home Page](https://adventofcode.com/2026)
+
+:star: **Stars:** 02/24 :star:
+
 ## [2025](2025)
 
 [Advent of Code 2025 Home Page](https://adventofcode.com/2025)
