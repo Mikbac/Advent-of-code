@@ -13,6 +13,24 @@ combinatorics.VariationsWithRepetition([]string{"a", "b"}, 2, []string{})
 
 Returns every length-2 sequence from the input, with repetition allowed.
 
+### VariationsStringWithRepetition
+
+```go
+combinatorics.VariationsStringWithRepetition([]string{"a", "b"}, 2, []string{})
+// `[]string{"aa", "ab", "ba", "bb"}`
+```
+
+Returns every length-2 string formed from the input, with repetition allowed.
+
+### VariationsStringWithoutRepetition
+
+```go
+combinatorics.VariationsStringWithoutRepetition([]string{"a", "b", "c"}, 2)
+// `[]string{"ab", "ac", "ba", "bc", "ca", "cb"}`
+```
+
+Returns every length-2 string formed from distinct input elements, without repetition.
+
 ------------------------------------------------------------------------------------------------------------
 
 ## lineReader
@@ -79,11 +97,20 @@ simpleFuncs.IntSubtractionAbs(3, 5)
 
 Returns the absolute difference between two integers.
 
-### SortMapByValuesAndReturnSortedKeys
+### SortMapByValuesAndReturnSortedIntKeys
 
 ```go
-simpleFuncs.SortMapByValuesAndReturnSortedKeys(map[int]int{1: 10, 2: 50, 3: 30})
+simpleFuncs.SortMapByValuesAndReturnSortedIntKeys(map[int]int{1: 10, 2: 50, 3: 30})
 // `[]int{2, 3, 1}`
 ```
 
-Returns the map's keys sorted by their values in descending order.
+Returns the map's int keys sorted by their values in descending order.
+
+### SortMapByValuesAndReturnSortedStringKeys
+
+```go
+simpleFuncs.SortMapByValuesAndReturnSortedStringKeys(map[string]int{"a": 10, "b": 50, "c": 30})
+// `[]string{"b", "c", "a"}`
+```
+
+Returns the map's string keys sorted by their values in descending order.

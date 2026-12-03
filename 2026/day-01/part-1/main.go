@@ -22,7 +22,7 @@ func solution(lines []int) int {
 		numberCounter[line] = numberCounter[line] + 1
 	}
 
-	values := simpleFuncs.SortMapByValuesAndReturnSortedKeys(numberCounter)
+	values := simpleFuncs.SortMapByValuesAndReturnSortedIntKeys(numberCounter)
 
 	return values[0] * values[1] * values[2]
 }
