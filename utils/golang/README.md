@@ -31,6 +31,37 @@ combinatorics.VariationsStringWithoutRepetition([]string{"a", "b", "c"}, 2)
 
 Returns every length-2 string formed from distinct input elements, without repetition.
 
+### Combinations
+
+```go
+combinatorics.Combinations([]string{"a", "b", "c"}, 2)
+// `[][]string{{"a", "b"}, {"a", "c"}, {"b", "c"}}`
+```
+
+Returns every length-k combination of the input without repetition.
+
+------------------------------------------------------------------------------------------------------------
+
+## geometric
+
+### IsAxisSquare
+
+```go
+geometric.IsAxisSquare([2]int{0, 0}, [2]int{0, 1}, [2]int{1, 0}, [2]int{1, 1})
+// `true`
+```
+
+Returns whether the four points form an axis-aligned square.
+
+### IsAxisOrRotatedSquare
+
+```go
+geometric.IsAxisOrRotatedSquare([2]int{0, 4}, [2]int{2, 0}, [2]int{4, 6}, [2]int{6, 2})
+// `true`
+```
+
+Returns whether the four points form a square, including a rotated square.
+
 ------------------------------------------------------------------------------------------------------------
 
 ## lineReader
