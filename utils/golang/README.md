@@ -64,6 +64,27 @@ Returns whether the four points form a square, including a rotated square.
 
 ------------------------------------------------------------------------------------------------------------
 
+## graphs
+
+### BfsWithDistances
+
+```go
+graphs.BfsWithDistances(map[string][]string{
+	"A": {"B", "C"},
+	"B": {"A", "D", "E"},
+	"C": {"A", "F"},
+	"D": {"B"},
+	"E": {"B", "F"},
+	"F": {"C", "E", "G"},
+	"G": {"F"},
+}, "A")
+// `map[int][]string{0: {"A"}, 1: {"B", "C"}, 2: {"D", "E", "F"}, 3: {"G"}}`
+```
+
+Groups reachable vertices by their shortest distance from the start vertex, measured in edges.
+
+------------------------------------------------------------------------------------------------------------
+
 ## lineReader
 
 ### ReadStringsFromFile
