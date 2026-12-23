@@ -2,9 +2,8 @@ package main
 
 // Created by MikBac on 2026
 //
-// requires z3:
-// brew install z3 && z3 --version
-// sudo apt update && sudo apt install z3 && z3 --version
+// requires z3 (5.5.0):
+// https://github.com/Z3Prover/z3/releases/tag/z3-5.5.0
 
 import (
 	"fmt"
